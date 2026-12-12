@@ -1,0 +1,7 @@
+mediapipe==1.2.3
+numpy>=2
+opencv-contrib-python>=4.12
+pyautogui>=0.9.54
+Pillow>=11
+pystray>=0.19.5
+pyinstaller>=6.16
